@@ -1,7 +1,7 @@
-# A×MC EDITION 
+# vanilla 1.0
 <img width="1600" height="720" alt="1002153943" src="https://github.com/user-attachments/assets/7fc575a1-6ec6-411f-8906-6cb5c76c199b" />
 
-# A-MC-edition- một trải nghiệm đầy đủ và chính thức 
+# vanilla1.0-edition- một trải nghiệm đầy đủ và chính thức 
 
 📱 chip
 
